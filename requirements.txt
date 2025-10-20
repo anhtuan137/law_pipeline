@@ -1,0 +1,6 @@
+pandas
+requests
+pymongo
+beautifulsoup4
+flask
+gunicorn
