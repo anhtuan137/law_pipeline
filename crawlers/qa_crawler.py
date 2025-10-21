@@ -33,7 +33,7 @@ def crawl_qa_data():
     else:
         stt = 1
 
-    for page in range(1001, 1300):
+    for page in range(1, 10):
         url = f"{list_url}/trang-{page}.htm" if page > 1 else f"{list_url}.htm"
         print(f"📄 Đang crawl trang {page}: {url}")
 
